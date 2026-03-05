@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-google-genai
+google-generativeai
+langchain-community
+python-dotenv
+pydantic
